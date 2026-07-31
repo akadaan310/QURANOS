@@ -1,0 +1,337 @@
+{
+  "ledger": [
+    {
+      "text": "I ate heavily at 11 PM again",
+      "tags": [],
+      "tokens": [
+        "excess"
+      ],
+      "wfst": {
+        "outputs": [
+          "[GHAFLAH_RISK]"
+        ],
+        "weight": -1.0,
+        "states": [
+          "GROUND",
+          "DRIFT"
+        ]
+      },
+      "scfg": {
+        "constants": [],
+        "logprob": null
+      },
+      "surahs": [
+        7,
+        39
+      ],
+      "emotions": {
+        "guilt": 0.6
+      },
+      "ripple": {
+        "tawbah_processor": 0.36,
+        "ad_duha_processor": 0.12
+      }
+    },
+    {
+      "text": "I snapped at my brother this morning",
+      "tags": [],
+      "tokens": [
+        "anger"
+      ],
+      "wfst": {
+        "outputs": [
+          "[SABR_OVERRIDE]"
+        ],
+        "weight": -1.0,
+        "states": [
+          "GROUND",
+          "DRIFT"
+        ]
+      },
+      "scfg": {
+        "constants": [],
+        "logprob": null
+      },
+      "surahs": [
+        3,
+        103
+      ],
+      "emotions": {
+        "anger": 0.7
+      },
+      "ripple": {
+        "sabr_processor": 0.35,
+        "taqwa_processor": 0.21
+      }
+    },
+    {
+      "text": "I prayed Fajr and read Quran today",
+      "tags": [],
+      "tokens": [
+        "faith",
+        "faith"
+      ],
+      "wfst": {
+        "outputs": [
+          "[TAQWA_ACTIVE]",
+          "[TAQWA_COMPOUND]"
+        ],
+        "weight": 6.0,
+        "states": [
+          "GROUND",
+          "TRAJECTORY",
+          "TRAJECTORY"
+        ]
+      },
+      "scfg": {
+        "constants": [],
+        "logprob": null
+      },
+      "surahs": [
+        23,
+        55
+      ],
+      "emotions": {
+        "gratitude": 0.5
+      },
+      "ripple": {
+        "mizan_processor": 0.25,
+        "nur_processor": 0.1
+      }
+    },
+    {
+      "text": "I helped a stranger carry groceries in the rain",
+      "tags": [],
+      "tokens": [
+        "charity",
+        "anger"
+      ],
+      "wfst": {
+        "outputs": [
+          "[MIZAN_SURPLUS]",
+          "[SABR_OVERRIDE]"
+        ],
+        "weight": 1.0,
+        "states": [
+          "GROUND",
+          "TRAJECTORY",
+          "DRIFT"
+        ]
+      },
+      "scfg": {
+        "constants": [],
+        "logprob": null
+      },
+      "surahs": [
+        2,
+        3
+      ],
+      "emotions": {
+        "gratitude": 0.3
+      },
+      "ripple": {}
+    },
+    {
+      "text": "I lost my grandmother last week and I cannot stop crying",
+      "tags": [],
+      "tokens": [
+        "neutral"
+      ],
+      "wfst": {
+        "outputs": [
+          "[NOISE]"
+        ],
+        "weight": 0.0,
+        "states": [
+          "GROUND",
+          "GROUND"
+        ]
+      },
+      "scfg": {
+        "constants": [],
+        "logprob": null
+      },
+      "surahs": [
+        93
+      ],
+      "emotions": {
+        "grief": 0.8
+      },
+      "ripple": {
+        "ad_duha_processor": 0.48,
+        "tawbah_processor": 0.16,
+        "kahf_processor": 0.16
+      }
+    }
+  ],
+  "hypergraph": {
+    "nodes": {
+      "m:7c513864fc17": {
+        "label": "I ate heavily at 11 PM again",
+        "kind": "memory"
+      },
+      "q:7:31": {
+        "label": "q:7:31",
+        "kind": "verse"
+      },
+      "q:39:53": {
+        "label": "q:39:53",
+        "kind": "verse"
+      },
+      "m:d5b5cbfd4fb3": {
+        "label": "I snapped at my brother this morning",
+        "kind": "memory"
+      },
+      "q:3:134": {
+        "label": "q:3:134",
+        "kind": "verse"
+      },
+      "q:103:1": {
+        "label": "q:103:1",
+        "kind": "verse"
+      },
+      "m:ac3177fbba85": {
+        "label": "I prayed Fajr and read Quran today",
+        "kind": "memory"
+      },
+      "q:55:9": {
+        "label": "q:55:9",
+        "kind": "verse"
+      },
+      "m:8d2757e0f0e6": {
+        "label": "I helped a stranger carry groceries in the rain",
+        "kind": "memory"
+      },
+      "q:2:153": {
+        "label": "q:2:153",
+        "kind": "verse"
+      },
+      "m:41f600d03d64": {
+        "label": "I lost my grandmother last week and I cannot stop crying",
+        "kind": "memory"
+      },
+      "q:93:1": {
+        "label": "q:93:1",
+        "kind": "verse"
+      }
+    },
+    "edges": [
+      {
+        "nodes": [
+          "m:7c513864fc17",
+          "q:39:53",
+          "q:7:31"
+        ],
+        "weight": 1.0,
+        "created": 1785485774.4762661,
+        "meta": {
+          "tags": []
+        }
+      },
+      {
+        "nodes": [
+          "m:d5b5cbfd4fb3",
+          "q:103:1",
+          "q:3:134"
+        ],
+        "weight": 1.0,
+        "created": 1785485830.5886655,
+        "meta": {
+          "tags": []
+        }
+      },
+      {
+        "nodes": [
+          "m:ac3177fbba85",
+          "q:55:9"
+        ],
+        "weight": 1.0,
+        "created": 1785485830.828781,
+        "meta": {
+          "tags": []
+        }
+      },
+      {
+        "nodes": [
+          "m:8d2757e0f0e6",
+          "q:2:153",
+          "q:3:134"
+        ],
+        "weight": 1.0,
+        "created": 1785485893.382736,
+        "meta": {
+          "tags": []
+        }
+      },
+      {
+        "nodes": [
+          "m:41f600d03d64",
+          "q:93:1"
+        ],
+        "weight": 1.0,
+        "created": 1785485893.5957336,
+        "meta": {
+          "tags": []
+        }
+      }
+    ]
+  },
+  "entanglement": {
+    "priorities": {
+      "ad_duha_processor": 0.6,
+      "humazah_processor": 0.0,
+      "tawbah_processor": 0.52,
+      "nur_processor": 0.1,
+      "ghafilah_processor": 0.0,
+      "kahf_processor": 0.16000000000000003,
+      "mizan_processor": 0.25,
+      "taqwa_processor": 0.21,
+      "sabr_processor": 0.35,
+      "asr_processor": 0.0
+    },
+    "history": [
+      {
+        "emotion": "guilt",
+        "magnitude": 0.6,
+        "ripple": {
+          "tawbah_processor": 0.36,
+          "ad_duha_processor": 0.12
+        },
+        "when": 1785485774.4762814
+      },
+      {
+        "emotion": "anger",
+        "magnitude": 0.7,
+        "ripple": {
+          "sabr_processor": 0.35,
+          "taqwa_processor": 0.21
+        },
+        "when": 1785485830.588678
+      },
+      {
+        "emotion": "gratitude",
+        "magnitude": 0.5,
+        "ripple": {
+          "mizan_processor": 0.25,
+          "nur_processor": 0.1
+        },
+        "when": 1785485830.828799
+      },
+      {
+        "emotion": "grief",
+        "magnitude": 0.8,
+        "ripple": {
+          "ad_duha_processor": 0.48,
+          "tawbah_processor": 0.16,
+          "kahf_processor": 0.16
+        },
+        "when": 1785485893.5957494
+      }
+    ]
+  },
+  "hia_active": {
+    "93": 0.5,
+    "61ded4ed16": 0.4,
+    "01ecb96e92": 0.4
+  }
+}

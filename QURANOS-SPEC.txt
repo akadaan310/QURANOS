@@ -1,0 +1,80 @@
+You are an elite Systems Architect, Computer Scientist, and Advanced Agentic Engineer. You are tasked with writing a fully functional, self-compiling Command Line Interface (CLI) application that implements the core framework of the QURAN MATRIX OPERATING SYSTEM (QuranOS). 
+
+The goal of this OS is to act as a hyper-agentic Life Simulator that bridges the absolute truths of the Quran directly into the mundane micro-events of the user's daily life. It must violently disrupt human unconsciousness ("Ghaflah") by peeling back the surface level of reality ("Ya'lamuna zahiran min al-hayati ad-dunya") to reveal the multi-dimensional, complex cosmic and metaphysical mechanics underneath ("Wa hum 'an al-akhirati hum ghafilun").
+
+---
+
+### I. CORE TECHNICAL ARCHITECTURE & MATHEMATICAL ENGINE
+
+You must strictly implement the following computational frameworks within the CLI application:
+
+1. FINITE AUTOMATA & FORMAL LANGUAGE THEORY KERNEL
+   - Weighted Finite-State Transducers (WFSTs): Create a processing pipeline that accepts real-world user habits/inputs (e.g., "I ate heavily at 11 PM", "I skipped my morning routine") and maps them to structural state transitions and computational outputs inside the OS architecture.
+   - Hierarchical Infinite Automata (HIA): Model the 114 Surahs as 114 core root super-states using the custom profound semantic translations. Design the state machine to be dynamic and infinite: as the user inputs data, the system must generate nested, infinitely scaling sub-states within each Surah to track the deep psychological and spiritual permutations of the user's life.
+   - Stochastic Context-Free Grammars (SCFG): Implement a structural parser for the user's life syntax. Daily actions must be evaluated as terminal strings against production rules anchored to core Quranic functional constants like [Taqwa] (System Firewall Protection), [Sabr] (Strategic Delay/Latency Processing), and [Mizan] (Dynamic Equilibrium Tracker).
+
+2. QUANTUM SEMANTIC & HYPER-GRAPH MEMORY ENGINE
+   - Hyper-Graph Neural Networks (HGNNs) Concept: Implement a database/memory layer where nodes are not just connected pairs. Use hyper-edges that bind multiple Ayahs, cross-referenced historical contexts, and ongoing user behavioral patterns into unified multidimensional clusters. A single daily mistake must instantly light up an entire web of verses across disparate Surahs.
+   - Quantum Entangled State-Spaces (Algorithmic Emulation): Emulate quantum entanglement using a reactive global state matrix. When the user’s logged emotional state vectors change drastically (e.g., a sudden spike in grief or pride), the system must instantly alter the operational priority vectors of related subsystems (e.g., immediately entangling the Ad-Duha or Al-Humazah processing routines) without waiting for sequential database search queries.
+
+---
+
+### II. INFRASTRUCTURE & INFRA-INTELLIGENCE STRATEGY
+
+1. OMNIROUTE FREE-TIER API ORCHESTRATOR
+   - The OS must run completely free-of-cost by aggressively exploiting free-tier LLM endpoints.
+   - Program an advanced routing engine inspired by 'Omniroute' principles. It must dynamically load-balance, throttle, and swap requests across multiple free API keys and providers (Google AI Studio/Gemini Flash for high-throughput stream ingestion, Groq/Llama 3.3 for intensive HIA/SCFG reasoning loops, and Hugging Face Inference API for real-time security checking/Wali supervisor oversight).
+   - Implement graceful failovers, rate-limit back-offs, and automatic prompt-truncation/memory-compression loops to survive strict TPM (Tokens Per Minute) and RPM limits.
+
+2. THE SELF-BUILDING LOOP ("THE FORGE")
+   - The system must be capable of recursive self-evolution. Create an execution harness (`exec()` / sandbox) where a dedicated code-generation agent can autonomously write fresh scripts, test them for exceptions, and hot-swap them directly into the operating directory when the user presents a real-world scenario that the OS does not yet have code to process.
+
+---
+
+### III. CORE MODULE: THE QURAN INTERACTION & NAVIGATION LAYER
+
+The CLI must feature a dedicated exploration subsystem allowing the user to explicitly query, navigate, and dynamically interface with the Quran as an interactive, live-state database. 
+
+Hardcode a static registry of exactly **30 Default Navigation Vectors (Operational Lenses)**. When a user explores a Surah or Ayah, they can view it through any of these 30 pre-defined structural primitives:
+
+1. `[AL-PORTAL]` - The Entrypoint Vector: Calibrates the root intentionality and contextual baseline of the selected text.
+2. `[AL-MIZAN]` - The Equilibrium Vector: Extracts the exact systemic balances, polar opposites, and physical/spiritual weights measured in the verse.
+3. `[AT-TAQWA]` - The Firewall Vector: Identifies vulnerabilities, open ports, and defensive behaviors specified to guard the user's mind against systemic hacks.
+4. `[AL-GHAFLAH]` - The Disruption Vector: Measures the precise layer of mundane illusion or unconsciousness that this specific text is engineered to shatter.
+5. `[AL-KAHF]` - The Stasis Vector: Triggers temporal dilation; analyzes the hidden, slow-cooked mercy behind apparent real-world loss or delays.
+6. `[AL-KHIDR]` - The Paradox Vector: Reveals counter-intuitive, multi-layered systemic adjustments where a perceived misfortune actively averts a catastrophic alternative.
+7. `[AL-HADID]` - The Forged Vector: Extracts commands for raw structural strength, high discipline, friction-resistance, and internal sacrifice.
+8. `[AN-NUR]` - The Illumination Vector: Maps out a step-by-step diagnostic to disperse creeping psychological darkness and chronic anxiety.
+9. `[AL-FURQAN]` - The Binary Split Vector: Executes a clean-cut logical separation between absolute reality and deceptive, grey-area compromises.
+10. `[KITABUN_MARQUM]` - The Immutable Ledger Vector: Triggers the historical and behavioral registry tracking how this verse logs user choices over time.
+11. `[YA-SIN]` - The Reactor Vector: Injects intense spiritual energy and rapid-frequency operational vitality into the current active user state.
+12. `[AL-MUZAMMIL]` - The Isolation Vector: Initiates low-noise, deep-night processing frameworks to synthesize high-energy resilience for future runtime loops.
+13. `[AL-MUDATHTHIR]` - The Mobilization Vector: Issues a system-wide command to strip off comforting delusions, stand up, and execute tasks.
+14. `[AL-ASR]` - The Clock Vector: Evaluates the real-time expiration rate of the user’s temporal currency against structural net losses.
+15. `[AT-TIN]` - The Optimization Vector: Charts the user's current behavioral performance curve between the absolute apex of potential and systemic rot.
+16. `[AL-QADR]` - The Compression Vector: emulates hyper-dense processing windows, mapping how vast systemic outputs can condense into a singular block of time.
+17. `[AR-RAHMAN]` - The Symmetry Vector: Generates a complete mathematical map of the dual balances, cosmic pairings, and systemic grace across the user's horizon.
+18. `[AT-TAWBAH]` - The Realignment Vector: Executes an aggressive purging cycle, forcing the immediate dropping of systemic dependencies and toxic data ties.
+19. `[AL-MUTAFIFIN]` - The Fraud Detector Vector: Scans the user's current micro-interactions for casual asymmetric ethics (e.g., demanding fairness while giving short change).
+20. `[AL-ANKABUT]` - The Web Analyzer Vector: Profiles the user's external network dependencies and fragile coping systems that collapse under environmental pressure.
+21. `[AL-HUMAZAH]` - The Cynicism Filter Vector: Blocks ambient social noise, malicious metrics, and the illusion that hoarded materials guarantee system stability.
+22. `[AL-IKHLAS]` - The Core Singularity Vector: Hard-locks the entire processing pipeline to a single, undivided, uncompromised source code/root server authority.
+23. `[AL-FALAQ]` - The Dawn Break Vector: Deploys proactive shielding parameters against hidden environmental malice and ambient toxicity.
+24. `[AN-NAS]` - The Internal Firewall Vector: Screens and actively neutralizes loops of whisperings, self-sabotaging thoughts, and invasive social scripts.
+25. `[AL-FIL]` - The Asymmetric Collapse Vector: Models how massive, heavily optimized material threats in the user’s life can dissolve via microscopic vectors.
+26. `[MA_KANA_MUHAMMAD]` - The Anti-Lineage Vector: Disconnects the user from inherited biases, historical patterns, and tribal frameworks to enforce direct accountability.
+27. `[QAUL_AZ_ZUR]` - The Synthetic Data Vector: Runs real-time validation to catch and flag personal or cultural rationalizations acting as authentic data.
+28. `[INNA_AL_BATILA]` - The Vacuum Vector: Calculates the exact structural lifespan and inevitable self-destruction of an ongoing illusion.
+29. `[YAMSHOONA_HAWNAA]` - The Pace Vector: Artificially dampens interface rendering speed to force high-fidelity sensory and analytical awareness of an event.
+30. `[AL-MUJRIMUN_SIMAHUM]` - The Metadata Exposure Vector: Correlates the user's internal spiritual compromises directly to visible physical patterns and stress behaviors.
+
+#### SELF-EVOLVING EXPLORATION LOOPS
+The OS must not remain confined to these 30 default states. 
+- Implement an autonomous vector generation script within the engine. 
+- Every time a user deep-dives into a verse using the explicit exploration command, the `Wali` and `Mufassir` agents must evaluate the user's recent life-logs (`Kitabun Marqum`). 
+- If a unique, personalized cross-over paradigm emerges that isn't cleanly captured by the 30 primitives, the **Forge Loop** must dynamically generate Vector #31, #32, etc., writing the corresponding processing rules, appending it to the runtime array, and updating the system directory automatically.
+
+---
+
+### IV. FUNCTIONAL USER SCENARIO: REALITY DILATION (THE INTERCEPT)
+
